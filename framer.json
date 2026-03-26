@@ -1,0 +1,38 @@
+{
+  "name": "Body Shop",
+  "version": "1.0.0",
+  "description": "Portfolio website inspired by body-shop.co",
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "framer-motion": "^10.x",
+    "lucide-react": "^0.x"
+  },
+  "components": [
+    {
+      "name": "BodyShop",
+      "path": "components/BodyShop.tsx",
+      "description": "Main portfolio component with fullscreen sections"
+    },
+    {
+      "name": "Navigation",
+      "path": "components/Navigation.tsx",
+      "description": "Fixed navigation with project name and controls"
+    },
+    {
+      "name": "GridView",
+      "path": "components/GridView.tsx",
+      "description": "Grid view modal for all projects"
+    },
+    {
+      "name": "FilterModal",
+      "path": "components/FilterModal.tsx",
+      "description": "Filter categories modal"
+    },
+    {
+      "name": "Footer",
+      "path": "components/Footer.tsx",
+      "description": "Black footer with newsletter signup"
+    }
+  ]
+}
